@@ -59,13 +59,15 @@ OAuth migration status: NOT_STARTED
 
 If you would rather have a clean, tested pull request landed well before **`2027-01-19`** and **`2027-04-30`** without sitting through scoping calls, I offer **100% async, fixed-price** migration PRs (zero video interviews):
 
-| Scope | What You Get | Fixed Price |
-| --- | --- | --- |
-| **API Token -> First-Party OAuth** | Replace `email/token` auth with customer-owned OAuth 2.0 + single-use `refresh_token` rotation + tests | **$200–$260** |
-| **Incremental Exemption + OAuth** | Wire existing cursor incremental sync behind first-party OAuth + remove legacy API token auth | **$250–$320** |
-| **Full Dual-Deadline Migration PR** | Time-based -> `/cursor.json` pagination + first-party OAuth + `429`/`403` backoff + cutover & rollback checklist | **$280–$350** |
+| Scope | What You Get | Fixed Price | Checkout |
+| --- | --- | --- | --- |
+| **Production Setup Pack & Priority Support** | Deployment checklist, config review & same-day async Q&A | **$49** | [Pay via Creem →](https://www.creem.io/product/prod_wruZuMHHoLCgZgMmSAb58) |
+| **Done-For-You Migration Sprint (Async PR)** | Adapter wiring, automated tests & rollback runbook (72h) | **$149** | [Pay via Creem →](https://www.creem.io/product/prod_5aRRJnZCU4jIUqDwNRQKH) |
+| **API Token -> First-Party OAuth** | Replace `email/token` auth with customer-owned OAuth 2.0 + single-use `refresh_token` rotation + tests | **$200–$260** | Email invoice |
+| **Incremental Exemption + OAuth** | Wire existing cursor incremental sync behind first-party OAuth + remove legacy API token auth | **$250–$320** | Email invoice |
+| **Full Dual-Deadline Migration PR** | Time-based -> `/cursor.json` pagination + first-party OAuth + `429`/`403` backoff + cutover & rollback checklist | **$280–$350** | Email invoice |
 
-- **Payment:** Payoneer, Upwork Direct Contracts, or PayPal Invoice.
+- **Payment:** Creem Instant Checkout (cards / Apple Pay / Google Pay), Payoneer, Upwork Direct Contracts, or PayPal Invoice.
 - **Contact:** `victorjones2027@gmail.com`
 
 ## License
